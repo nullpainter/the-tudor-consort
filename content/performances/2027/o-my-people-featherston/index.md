@@ -7,7 +7,8 @@ summary = ""
 performanceDate = 2027-03-20
 performanceTime = "3pm"
 venue = """
-Featherston
+ANZAC Hall  
+62 Bell Street, Featherston
 """
 ticketUrl = "https://events.humanitix.com/o-my-people-featherston"
 +++
