@@ -10,7 +10,7 @@ disableKinds = ["taxonomy"]
 
 [params]
 concertOffset = 0
-currentYear = 2026
+currentYear = 2027
 
 [[build.cachebusters]]
 source = 'layouts/.*'
