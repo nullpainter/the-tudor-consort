@@ -2,8 +2,7 @@
 title = "Lotti and Handel with NZ Barok"
 summary = ""
 performanceDate = 2027-11-14
-performanceTime = "7:30pm"
-preconcertTalkTime = "7pm"
+performanceTime = "2:30pm"
 venue = """
 Wellington Cathedral of St Paul  
 Hill Street, Wellington

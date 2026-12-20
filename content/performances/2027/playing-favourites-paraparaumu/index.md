@@ -6,7 +6,8 @@ summary = ""
 performanceDate = 2027-06-12
 performanceTime = "3pm"
 venue = """
-Paraparaumu
+St Paul’s Anglican Church  
+1 Langdale Avenue, Paraparaumu
 """
 ticketUrl = "https://events.humanitix.com/playing-favourites-kapiti"
 +++

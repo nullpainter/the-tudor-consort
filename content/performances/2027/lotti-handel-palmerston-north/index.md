@@ -3,7 +3,7 @@ title = "Lotti and Handel with NZ Barok"
 subTitle = "The Tudor Consort in Palmerston North"
 summary = ""
 performanceDate = 2027-11-13
-performanceTime = "3pm"
+performanceTime = "2:30pm"
 venue = """
 Palmerston North
 """
